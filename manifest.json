@@ -1,0 +1,17 @@
+{
+  "name": "ForcepsGuide",
+  "short_name": "Forceps",
+  "description": "Comprehensive Dental Extraction & Endo Guide",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0f1219",
+  "theme_color": "#5ba3d9",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/512/tooth.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
